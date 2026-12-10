@@ -6,3 +6,5 @@
 ![Sancocho](https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1905/3.-Platos-Dominicana-Sancocho-1.webp)
 3. El chivo, un plato que es o muy amado o muy odiado, pero a pesar de todo es más amado que odiado. Una carne característica de lugares como Monte Cristi, que le saben sacar el sazón al chivo.
 ![chivo guisado](https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1905/8.-Platos-Dominicana-Chivo-Guisado-1.webp)
+
+  Link de la pagina: [https://josuerafaeldelarosaperez79-cpu.github.io/01odin-recipes/](https://josuerafaeldelarosaperez79-cpu.github.io/01odin-recipes/)
