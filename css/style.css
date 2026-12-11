@@ -3,3 +3,31 @@ img{
     height: auto;
 }
 
+ul{
+    color: red;
+}
+
+.titulo{
+    color: white;
+    background-color: tomato;
+    text-align: center;
+}
+
+p, li{
+    text-align: justify;
+    font-size: 20px;
+}
+
+.Home{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color: blue;
+    font-style: italic;
+    text-align: center;
+}
+
+.Descripción{
+    text-align: center;
+    font-family: cursive ;
+}
+
